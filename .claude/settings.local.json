@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:screenshots.unyx.io)",
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(sed -i 's/width: 84,/width: 108,/' /home/grady/marathon-upgrade-tracker/app/components/UpgradeCard.tsx)",
+      "Bash(sed -i 's/width: 84 }}/width: 108 }}/' /home/grady/marathon-upgrade-tracker/app/components/UpgradeGrid.tsx)",
+      "Bash(sed -i 's/repeat\\(6, 84px\\)/repeat\\(6, 108px\\)/' /home/grady/marathon-upgrade-tracker/app/components/UpgradeGrid.tsx)",
+      "Bash(npx tsc *)",
+      "Bash(node -e ' *)",
+      "Bash(awk 'NR==5{print length\\($0\\)}' app/data/midaCells.ts app/data/arachne.ts)"
+    ]
+  }
+}

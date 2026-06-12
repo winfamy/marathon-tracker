@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes ug-prism-hue {
+  from { filter: hue-rotate(0deg); }
+  to   { filter: hue-rotate(360deg); }
+}
+
+@keyframes ug-pearl {
+  0%   { background: #f0d8ff; border-color: #f0d8ff; }
+  20%  { background: #ffd8f0; border-color: #ffd8f0; }
+  40%  { background: #d8f0ff; border-color: #d8f0ff; }
+  60%  { background: #d8ffe8; border-color: #d8ffe8; }
+  80%  { background: #fff8d8; border-color: #fff8d8; }
+  100% { background: #f0d8ff; border-color: #f0d8ff; }
+}
+
+.ug-vip-border { animation: ug-prism-hue 3s linear infinite; }
+.ug-vip-star   { animation: ug-prism-hue 3s linear infinite; }
+.ug-vip-pip    { animation: ug-pearl 4s linear infinite; }
